@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>📚 Book Finder</h2>
+        <p>Discover your next favourite book!</p>
+    </header>
+
+    <main>
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                placeholder="Search by book title or author...">
+            <button onclick="searchBooks()">Search</button>
+        </div>
+
+        <div class="filters">
+            <label for="sortSelect">Sort by year:</label>
+            <select id="sortSelect" onchange="sortBooks()">
+                <option value="relevance">Relevance</option>
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+            </select>
+        </div>
+
+        <p id="message">Search for your favourite books.</p>
+        <div id="bookContainer" class="book-container"></div>
+    </main>
+
+    <footer>
+        <p>Book Finder | Powered by Open Library API</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
